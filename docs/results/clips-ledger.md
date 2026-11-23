@@ -93,3 +93,25 @@ Batch 7 (2026-11-04, originality layer on):
 | tamil_ | vU0MYIoZ0Xc (Excess Cinema, Tamil mass movie vs Bollywood drama) | barely_01, road_02, dignity_03, fail_04 | blur (all film footage; Odoo sponsor skipped) |
 | driver_ | ZM_EszgRD64 (Jack's Movie Reviews, Baby Driver: A Lesson in Storytelling) | fundamentals_01, onepage_02, consistent_03, show_04 | blur (all film footage) |
 | donna_ | ziE5g-BOWGs (Still Here Hollywood Podcast, Donna Mills) | contract_01, star_02, producer_03, mom_04, redo_05 | blur (wide two-shot and close-ups) |
+
+Batch 18 (2026-11-23, originality layer on, blur mode, all Psych2Go unless noted):
+| crush_ | 6mqzcnmgTPU (7 types of toxic crushes) | ghoster_01, bully_04, cheater_05, user_06, isolator_07 | blur |
+| mhw_ | 5bNI_NloNa8 (10 signs mental health is getting worse) | interest_01, overwhelm_02, drained_05, scattered_07 | blur |
+| mature_ | hxCvJJv2vw8 (8 ways to become more emotionally mature) | name_01, own_02, open_05, pause_07, today_08 | blur |
+| manip_ | vuG2g8qV1FY (6 signs you're manipulative) | knowitall_01, jealous_04, direct_05, bait_06 | blur |
+| avoid_ | nqlce10FyVU (8 signs of avoidant attachment) | neglect_01, suppress_02, alone_06, trust_07 | blur |
+| narc_ | bVK6lhpL8iU (9 signs someone is a narcissist) | listen_01, admire_03, critic_04, gaslight_08 | blur |
+| toxic_ | H_Dqczmp8Kc (8 signs of narcissistic abuse) | spin_01, shrink_02, worst_03 | blur |
+| bottle_ | b7l5UQSKHRU (6 signs you're bottling up emotions) | erupt_01, distract_02, mask_03 | blur |
+| sanx_ | MpovjH-06Uc (8 signs of social anxiety) | judged_01, relationships_03, overthink_04 | blur |
+| cant_ | 3vuBoe9Mp6M (7 types of people you can't help) | victim_01, doubter_06, quitter_07 | blur |
+| rel_ | zWb6sO2vodY (10 behaviors that destroy relationships) | stonewall_01, defensive_03, critic_04, compete_08, mindread_10 | blur |
+| self_ | BWP3NSDpF6U (8 things about self-love) | ups_01, selfish_02, slow_03, hard_08 | blur |
+| stress_ | o18I23HCQtE (6 daily habits to reduce stress) | dishes_01, challenge_04, meditate_05 | blur |
+| mbti_ | Gv3dwavgZ9Y (MBTI, Evelvaii) | enfp_01, entp_02, intp_03, enfj_04, entj_05, infj_06, intj_07, esfp_08, isfp_09, istp_10 | blur |
+| trauma_ | tPNDHRVXsws (7 things people with trauma do) | social_01, shutdown_02 | blur |
+| single_ | TVq5infc0xY (5 mindsets that keep you single, Evelvaii) | incomplete_01, rightperson_02, mindset_03 | blur |
+| lee_ | DWZHqMpg_Lc (Sage's Rain, Philosophy of Rock Lee) | defeat_01, believe_02, vulnerable_03, hardwork_04 | blur (4:3 footage, CN corner logo) |
+| pain_ | jRWw6TW8a1Y (Sage's Rain, Pain's Philosophy) | vengeance_01, loss_02 | blur |
+Batch 19 (2026-11-23): adhd_ O0-9Zh6PZaM (bored_02, details_03, chores_04); sanxb_ b4kfRxvj1Jc (drain_01, quality_04, judging_06, harshest_07); manhwa_ VFHB6AfJpDw (Serracha, hurt_01); witch_ XYK3EBxrSgQ (Basement Life, page_01, new_02). All blur.
+Unused (batch 18): Psych2Go fyV0NksMbiE (attachment styles), 9uNWk0hsY84, psbms1aH9JI, mpK3A_m1-rE (colour psychology), x9flq3vb9JU (sleep positions), 4hG9wI5-_Lc and C07DdQbnFMs (used in batch 7); W9gFLHg8AP0 (RinCaps manga, 1 h, still transcribing at handoff). More Evelvaii/Psych2Go CC BY videos found by find.sh: she33LZsP7k, ha-u3MsOeSI, 7oVKvxKTp2M, RpcjziNlC7A, nMdOXWAFNXQ, RJ6Hq6jZRJg, ovgBTK02j-k (not downloaded).

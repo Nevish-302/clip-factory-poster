@@ -932,17 +932,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1116867397877202"
+      "facebook_reel": "1116867397877202",
+      "instagram_reel": "18107073752528496"
     },
-    "errors": {
-      "instagram_reel": "Upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
+    "errors": {},
     "facebookScheduled": true,
     "attempts": {
       "instagram_reel": 1
-    }
+    },
+    "postedAt": "2026-11-08T13:31:08.043Z",
+    "assetDeleted": true
   },
   {
     "id": "ma18_customer_04",
@@ -953,12 +954,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2184563392417081"
+      "facebook_reel": "2184563392417081",
+      "instagram_reel": "18102844643179912"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-08T14:30:46.903Z",
+    "assetDeleted": true
   },
   {
     "id": "harari_worldcup_04",
@@ -969,12 +973,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1427527432204082"
+      "facebook_reel": "1427527432204082",
+      "instagram_reel": "18645497434028080"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-09T03:30:47.036Z",
+    "assetDeleted": true
   },
   {
     "id": "nadella_learning_04",
@@ -985,12 +992,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1828816288336310"
+      "facebook_reel": "1828816288336310",
+      "instagram_reel": "18058986764801274"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-09T07:30:46.358Z",
+    "assetDeleted": true
   },
   {
     "id": "mills_wilder_04",
@@ -1001,12 +1011,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1556008693236876"
+      "facebook_reel": "1556008693236876",
+      "instagram_reel": "17916528420546420"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-09T14:30:58.372Z",
+    "assetDeleted": true
   },
   {
     "id": "karp_philosophy_04",
@@ -1017,12 +1030,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1429321358613508"
+      "facebook_reel": "1429321358613508",
+      "instagram_reel": "18118306613028643"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-10T03:31:00.432Z",
+    "assetDeleted": true
   },
   {
     "id": "ma15_taichi_05",
@@ -1033,12 +1049,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "4378389965824817"
+      "facebook_reel": "4378389965824817",
+      "instagram_reel": "18136054148496099"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-10T07:30:53.003Z",
+    "assetDeleted": true
   },
   {
     "id": "ma18_hire_05",
@@ -1049,12 +1068,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1416140453482944"
+      "facebook_reel": "1416140453482944",
+      "instagram_reel": "17966154957216466"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-10T14:31:03.266Z",
+    "assetDeleted": true
   },
   {
     "id": "harari_rats_05",
@@ -1065,12 +1087,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1836128774472092"
+      "facebook_reel": "1836128774472092",
+      "instagram_reel": "18343232239258274"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-11T03:31:05.505Z",
+    "assetDeleted": true
   },
   {
     "id": "nadella_inflation_05",
@@ -1081,12 +1106,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1087307930991788"
+      "facebook_reel": "1087307930991788",
+      "instagram_reel": "18347694712250955"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-11T07:30:46.847Z",
+    "assetDeleted": true
   },
   {
     "id": "mills_nanny_05",
@@ -1097,12 +1125,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "4587431421501489"
+      "facebook_reel": "4587431421501489",
+      "instagram_reel": "18076622993782412"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-11T14:31:09.156Z",
+    "assetDeleted": true
   },
   {
     "id": "karp_aptitude_05",
@@ -1113,12 +1144,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1656028305970487"
+      "facebook_reel": "1656028305970487",
+      "instagram_reel": "18131837323865919"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-12T03:31:11.471Z",
+    "assetDeleted": true
   },
   {
     "id": "sadhguru_anger_01",
@@ -1262,12 +1296,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2299516647292283"
+      "facebook_reel": "2299516647292283",
+      "instagram_reel": "17911020663670247"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-08T16:31:06.351Z",
+    "assetDeleted": true
   },
   {
     "id": "kharma_phone_04",
@@ -1278,12 +1315,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "29431474679811471"
+      "facebook_reel": "29431474679811471",
+      "instagram_reel": "18100578152106149"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-09T11:00:46.967Z",
+    "assetDeleted": true
   },
   {
     "id": "cellini_onepage_03",
@@ -1294,12 +1334,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1659277335942538"
+      "facebook_reel": "1659277335942538",
+      "instagram_reel": "18077643074743016"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-09T16:31:14.692Z",
+    "assetDeleted": true
   },
   {
     "id": "kharma_twohours_05",
@@ -1310,12 +1353,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1830322928163795"
+      "facebook_reel": "1830322928163795",
+      "instagram_reel": "18121348286004987"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-10T11:00:49.977Z",
+    "assetDeleted": true
   },
   {
     "id": "cellini_spatial_04",
@@ -1326,12 +1372,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1113751608369109"
+      "facebook_reel": "1113751608369109",
+      "instagram_reel": "18147747232571908"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-10T16:30:57.854Z",
+    "assetDeleted": true
   },
   {
     "id": "cellini_partner_05",
@@ -1342,12 +1391,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1710296927463187"
+      "facebook_reel": "1710296927463187",
+      "instagram_reel": "18176667328456847"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-11T11:01:15.981Z",
+    "assetDeleted": true
   },
   {
     "id": "nyema_blame_01",
@@ -1358,12 +1410,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2580341392484606"
+      "facebook_reel": "2580341392484606",
+      "instagram_reel": "18014703260767719"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-11T16:31:02.863Z",
+    "assetDeleted": true
   },
   {
     "id": "aisha_choice_01",
@@ -1374,12 +1429,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1159334533329184"
+      "facebook_reel": "1159334533329184",
+      "instagram_reel": "18131232262842248"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-12T07:31:01.425Z",
+    "assetDeleted": true
   },
   {
     "id": "nyema_balloon_02",
@@ -1390,12 +1448,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1111473271855203"
+      "facebook_reel": "1111473271855203",
+      "instagram_reel": "18220723090360457"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-12T11:01:34.631Z",
+    "assetDeleted": true
   },
   {
     "id": "aisha_memories_02",
@@ -1406,12 +1467,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "959905533865965"
+      "facebook_reel": "959905533865965",
+      "instagram_reel": "17954198550345105"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-12T14:30:46.670Z",
+    "assetDeleted": true
   },
   {
     "id": "nyema_goodday_03",
@@ -1422,12 +1486,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1158631083216818"
+      "facebook_reel": "1158631083216818",
+      "instagram_reel": "18080526536740330"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "attempts": {
+      "instagram_reel": 1
+    },
+    "postedAt": "2026-11-12T17:01:28.462Z",
+    "assetDeleted": true
   },
   {
     "id": "aisha_art_03",
@@ -1438,12 +1508,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1111438841864096"
+      "facebook_reel": "1111438841864096",
+      "instagram_reel": "18187727050424434"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-13T03:31:00.065Z",
+    "assetDeleted": true
   },
   {
     "id": "nyema_response_04",
@@ -1454,12 +1527,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1915715423169667"
+      "facebook_reel": "1915715423169667",
+      "instagram_reel": "17882333826554849"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "attempts": {
+      "instagram_reel": 1
+    },
+    "postedAt": "2026-11-13T08:00:45.510Z",
+    "assetDeleted": true
   },
   {
     "id": "aisha_dogs_04",
@@ -1470,12 +1549,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "4059901827646565"
+      "facebook_reel": "4059901827646565",
+      "instagram_reel": "18101441444095475"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-13T11:00:47.761Z",
+    "assetDeleted": true
   },
   {
     "id": "psych_name_01",
@@ -1486,12 +1568,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2362789444576106"
+      "facebook_reel": "2362789444576106",
+      "instagram_reel": "18642887422058265"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-13T14:30:58.689Z",
+    "assetDeleted": true
   },
   {
     "id": "psychb_onething_01",
@@ -1502,12 +1587,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "1850066012793175"
+      "facebook_reel": "1850066012793175",
+      "instagram_reel": "18099712835111795"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-13T16:31:07.080Z",
+    "assetDeleted": true
   },
   {
     "id": "psych_askbig_02",
@@ -1518,12 +1606,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2110842519804541"
+      "facebook_reel": "2110842519804541",
+      "instagram_reel": "18013613630771070"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-14T03:30:48.424Z",
+    "assetDeleted": true
   },
   {
     "id": "psychb_prep_02",
@@ -1534,12 +1625,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "4514793158759994"
+      "facebook_reel": "4514793158759994",
+      "instagram_reel": "17917811247498379"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-14T07:30:54.256Z",
+    "assetDeleted": true
   },
   {
     "id": "psych_mirror_03",
@@ -1550,12 +1644,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "879807955224402"
+      "facebook_reel": "879807955224402",
+      "instagram_reel": "18000152966828356"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-14T11:01:14.708Z",
+    "assetDeleted": true
   },
   {
     "id": "psychb_relax_03",
@@ -1566,12 +1663,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2836977060032393"
+      "facebook_reel": "2836977060032393",
+      "instagram_reel": "18144833509619051"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-14T14:31:00.456Z",
+    "assetDeleted": true
   },
   {
     "id": "psych_nod_04",
@@ -1582,12 +1682,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
+    "posted": true,
     "results": {
-      "facebook_reel": "2395929727813999"
+      "facebook_reel": "2395929727813999",
+      "instagram_reel": "18133603450688482"
     },
     "errors": {},
-    "facebookScheduled": true
+    "facebookScheduled": true,
+    "postedAt": "2026-11-14T16:30:49.502Z",
+    "assetDeleted": true
   },
   {
     "id": "psychb_hype_04",
@@ -1598,9 +1701,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2313361272841561",
+      "instagram_reel": "17971534766962783"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-15T03:30:54.242Z",
+    "assetDeleted": true
   },
   {
     "id": "psych_gum_05",
@@ -1611,9 +1720,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1490437619623347",
+      "instagram_reel": "17887561302625969"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-15T07:31:02.842Z",
+    "assetDeleted": true
   },
   {
     "id": "conor_webcam_01",
@@ -1624,9 +1739,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1773461513956644",
+      "instagram_reel": "18102478136413064"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-15T11:01:17.765Z",
+    "assetDeleted": true
   },
   {
     "id": "idea_eyecontact_01",
@@ -1637,9 +1758,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2157070871862701",
+      "instagram_reel": "18115479683129788"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-15T14:31:09.791Z",
+    "assetDeleted": true
   },
   {
     "id": "conor_speaking_02",
@@ -1650,9 +1777,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "3336168026771653",
+      "instagram_reel": "18109583260968019"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-15T16:31:00.629Z",
+    "assetDeleted": true
   },
   {
     "id": "idea_story_02",
@@ -1663,9 +1796,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1550083053546948",
+      "instagram_reel": "18117921635039647"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-16T03:30:57.756Z",
+    "assetDeleted": true
   },
   {
     "id": "conor_pottery_03",
@@ -1676,9 +1815,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1099727369556595",
+      "instagram_reel": "18355395700264680"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "attempts": {
+      "instagram_reel": 2
+    },
+    "postedAt": "2026-11-16T08:30:48.625Z",
+    "assetDeleted": true
   },
   {
     "id": "idea_stress_03",
@@ -1689,9 +1837,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "930669296650823",
+      "instagram_reel": "18094945130228228"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-16T11:01:11.863Z",
+    "assetDeleted": true
   },
   {
     "id": "conor_practice_04",
@@ -1702,9 +1856,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1123945527110307",
+      "instagram_reel": "18105603035563032"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-16T14:30:47.834Z",
+    "assetDeleted": true
   },
   {
     "id": "fisher_results_01",
@@ -1715,9 +1875,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1397715975777158",
+      "instagram_reel": "18093023720701131"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "attempts": {
+      "instagram_reel": 1
+    },
+    "postedAt": "2026-11-16T17:01:24.269Z",
+    "assetDeleted": true
   },
   {
     "id": "fisherb_reasons_01",
@@ -1728,9 +1897,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1703678831415647",
+      "instagram_reel": "17919925611541693"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-17T03:30:46.633Z",
+    "assetDeleted": true
   },
   {
     "id": "fisher_iwe_02",
@@ -1741,9 +1916,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1152947844080816",
+      "instagram_reel": "18000937185042976"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-17T07:31:09.343Z",
+    "assetDeleted": true
   },
   {
     "id": "fisherb_book_02",
@@ -1754,9 +1935,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1852915029236360",
+      "instagram_reel": "18657568000030781"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-17T11:01:15.221Z",
+    "assetDeleted": true
   },
   {
     "id": "fisher_stories_03",
@@ -1767,9 +1954,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "917605041319399",
+      "instagram_reel": "18135418660780633"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-17T14:30:57.646Z",
+    "assetDeleted": true
   },
   {
     "id": "fisherb_research_03",
@@ -1780,9 +1973,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1044731804765725",
+      "instagram_reel": "18224238823344957"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-17T16:31:08.740Z",
+    "assetDeleted": true
   },
   {
     "id": "fisher_redpen_04",
@@ -1793,9 +1992,18 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2510464736112096",
+      "instagram_reel": "18138359641654976"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "attempts": {
+      "instagram_reel": 1
+    },
+    "postedAt": "2026-11-18T04:00:48.218Z",
+    "assetDeleted": true
   },
   {
     "id": "fisherb_anything_04",
@@ -1806,9 +2014,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1169986875981055",
+      "instagram_reel": "18131220512494495"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-18T07:31:10.439Z",
+    "assetDeleted": true
   },
   {
     "id": "fisher_effort_05",
@@ -1819,9 +2033,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1449934359800629",
+      "instagram_reel": "17963829429080666"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-18T11:01:13.173Z",
+    "assetDeleted": true
   },
   {
     "id": "mattis_improve_01",
@@ -1832,9 +2052,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1779771496617158",
+      "instagram_reel": "17958108522276208"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-18T14:31:04.046Z",
+    "assetDeleted": true
   },
   {
     "id": "yc_terrible_01",
@@ -1845,9 +2071,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "3619048534900505",
+      "instagram_reel": "18023800412729205"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-18T16:30:47.572Z",
+    "assetDeleted": true
   },
   {
     "id": "mattis_reading_02",
@@ -1858,9 +2090,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1104659345534376",
+      "instagram_reel": "17916982146472391"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-19T03:30:57.322Z",
+    "assetDeleted": true
   },
   {
     "id": "yc_market_02",
@@ -1871,9 +2109,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1027310303780746",
+      "instagram_reel": "17950415163357625"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-19T07:30:48.078Z",
+    "assetDeleted": true
   },
   {
     "id": "mattis_trust_03",
@@ -1884,9 +2128,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1092596440445148",
+      "instagram_reel": "18118433411021782"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-19T11:01:07.132Z",
+    "assetDeleted": true
   },
   {
     "id": "yc_pager_03",
@@ -1897,9 +2147,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1312383437663253",
+      "instagram_reel": "18112380562907404"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-19T14:31:01.699Z",
+    "assetDeleted": true
   },
   {
     "id": "mattis_reason_04",
@@ -1910,9 +2166,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1650301483112159",
+      "instagram_reel": "18183699334429745"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-19T16:31:08.071Z",
+    "assetDeleted": true
   },
   {
     "id": "yc_pinterest_04",
@@ -1923,9 +2185,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1635533938122127",
+      "instagram_reel": "18017899901755164"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-20T03:30:56.363Z",
+    "assetDeleted": true
   },
   {
     "id": "mattis_excuse_05",
@@ -1936,9 +2204,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1634850698298457",
+      "instagram_reel": "17958159786291400"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-20T07:30:58.269Z",
+    "assetDeleted": true
   },
   {
     "id": "yc_bad_05",
@@ -1949,9 +2223,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1152294753804573",
+      "instagram_reel": "18191524831413145"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-20T11:01:12.594Z",
+    "assetDeleted": true
   },
   {
     "id": "robinb_networth_01",
@@ -1962,9 +2242,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1473602288043338",
+      "instagram_reel": "18071931140788003"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-20T14:31:05.717Z",
+    "assetDeleted": true
   },
   {
     "id": "robin_possessions_01",
@@ -1975,9 +2261,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1350439360404684",
+      "instagram_reel": "18287376127290448"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-20T16:30:47.334Z",
+    "assetDeleted": true
   },
   {
     "id": "robinb_pot_02",
@@ -1988,9 +2280,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "4097680437195028",
+      "instagram_reel": "18097416554176539"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-21T03:31:07.694Z",
+    "assetDeleted": true
   },
   {
     "id": "robin_tech_02",
@@ -2001,9 +2299,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1182505101113311",
+      "instagram_reel": "18105868235566654"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-21T07:30:46.846Z",
+    "assetDeleted": true
   },
   {
     "id": "robinb_computer_03",
@@ -2014,9 +2318,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1430531062992109",
+      "instagram_reel": "18346758529250394"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-21T11:01:02.472Z",
+    "assetDeleted": true
   },
   {
     "id": "robin_photos_03",
@@ -2027,9 +2337,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1473208929203352",
+      "instagram_reel": "18003435129010516"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-21T14:30:47.253Z",
+    "assetDeleted": true
   },
   {
     "id": "robinb_story_04",
@@ -2040,9 +2356,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1077456652007164",
+      "instagram_reel": "18110550037950557"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-21T16:31:13.754Z",
+    "assetDeleted": true
   },
   {
     "id": "robin_clothes_04",
@@ -2053,9 +2375,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1122846737304688",
+      "instagram_reel": "17926436370449700"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-22T03:30:46.323Z",
+    "assetDeleted": true
   },
   {
     "id": "robinb_slow_05",
@@ -2066,9 +2394,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2327388511371145",
+      "instagram_reel": "18444454558177785"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-22T07:31:00.529Z",
+    "assetDeleted": true
   },
   {
     "id": "ieltsb_testmode_01",
@@ -2079,9 +2413,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1539905587904451",
+      "instagram_reel": "17950858089071780"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-22T11:01:15.331Z",
+    "assetDeleted": true
   },
   {
     "id": "ielts_worst_01",
@@ -2092,9 +2432,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1170322142115610",
+      "instagram_reel": "18101492720430645"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-22T14:31:11.472Z",
+    "assetDeleted": true
   },
   {
     "id": "ieltsb_offtopic_02",
@@ -2105,9 +2451,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2307173773404577",
+      "instagram_reel": "18115196528186566"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-22T16:31:05.725Z",
+    "assetDeleted": true
   },
   {
     "id": "ielts_hardq_02",
@@ -2118,9 +2470,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1521371759328567",
+      "instagram_reel": "17998287363115480"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-23T03:30:54.959Z",
+    "assetDeleted": true
   },
   {
     "id": "ieltsb_coffee_03",
@@ -2131,9 +2489,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "2038840743499846",
+      "instagram_reel": "18136055686761185"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-23T07:30:53.452Z",
+    "assetDeleted": true
   },
   {
     "id": "ielts_words_04",
@@ -2144,9 +2508,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1167474252369379",
+      "instagram_reel": "18115357414886904"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-23T11:00:41.662Z",
+    "assetDeleted": true
   },
   {
     "id": "ieltsb_memorize_04",
@@ -2157,9 +2527,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "28772841219064796",
+      "instagram_reel": "18237298828333772"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-23T14:31:02.147Z",
+    "assetDeleted": true
   },
   {
     "id": "madara_behind_01",
@@ -2170,9 +2546,15 @@
       "instagram_reel",
       "facebook_reel"
     ],
-    "posted": false,
-    "results": {},
-    "errors": {}
+    "posted": true,
+    "results": {
+      "facebook_reel": "1613480290531788",
+      "instagram_reel": "18418811356085574"
+    },
+    "errors": {},
+    "facebookScheduled": true,
+    "postedAt": "2026-11-23T16:31:14.325Z",
+    "assetDeleted": true
   },
   {
     "id": "itachi_mature_01",
@@ -2184,8 +2566,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "28937018315991297"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "madara_choice_02",
@@ -2197,8 +2582,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "1874865087037345"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "itachi_options_02",
@@ -2210,8 +2598,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "2068161633842791"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "madara_right_03",
@@ -2224,7 +2615,9 @@
     ],
     "posted": false,
     "results": {},
-    "errors": {}
+    "errors": {
+      "facebook_reel": "We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More"
+    }
   },
   {
     "id": "itachi_gray_03",
@@ -2699,6 +3092,1059 @@
     "file": "donna_redo_05.mp4",
     "caption": "Asked what she would redo in her career, Donna Mills says nothing: change one thing and you do not know how it turns out. A calm way to look at regret.\n\nSource: Donna Mills \"Knots Landing\" (Still Here Hollywood Podcast w/ Steve Kmetko) (CC BY) https://www.youtube.com/watch?v=ziE5g-BOWGs\n\n#Regret #Perspective #Career #DonnaMills #Reels",
     "scheduledFor": "2026-12-02T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_enfp_01",
+    "file": "mbti_enfp_01.mp4",
+    "caption": "Psych2Go on how people perceive the ENFP (the campaigner): free-spirited, friendly and good at understanding others, but often starting new projects without finishing them.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ENFP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-02T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "crush_ghoster_01",
+    "file": "crush_ghoster_01.mp4",
+    "caption": "Psych2Go on the ghoster crush: someone who disappears instead of being honest is avoiding the awkward part, and you deserve someone who considers your feelings.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-02T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_entp_02",
+    "file": "mbti_entp_02.mp4",
+    "caption": "Psych2Go on how people perceive the ENTP (the debater): charming, curious, thriving on a battle of wits, but they may struggle to recall specifics because they see the bigger picture.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ENTP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-02T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mature_name_01",
+    "file": "mature_name_01.mp4",
+    "caption": "Emotional maturity starts with identifying what you feel and why. Being aware of the feeling helps you manage it instead of reacting to it.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-02T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_intp_03",
+    "file": "mbti_intp_03.mp4",
+    "caption": "Psych2Go on how people perceive the INTP (the thinker): inventive, with a strong intellect and unique perspectives, and not someone who pushes themselves on others.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #INTP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-03T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "rel_stonewall_01",
+    "file": "rel_stonewall_01.mp4",
+    "caption": "Stonewalling means avoiding painful or emotional topics. Tabling a talk once in a while is fine, but those topics are important to the health of the relationship.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-03T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_enfj_04",
+    "file": "mbti_enfj_04.mp4",
+    "caption": "Psych2Go on how people perceive the ENFJ (the giver): respectful, dependable and good at bringing out the best in others, but being too empathetic can mean taking on others' responsibilities.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ENFJ #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-03T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "crush_bully_04",
+    "file": "crush_bully_04.mp4",
+    "caption": "A crush who is rude to staff, strangers or your friends is a major red flag: even if they are nice to you, there is no guarantee they will not treat you the same way.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-03T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_entj_05",
+    "file": "mbti_entj_05.mp4",
+    "caption": "Psych2Go on how people perceive the ENTJ (the commander): visionaries who take charge, but who can also come across as controlling when they make demands without giving others time to process.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ENTJ #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-03T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mhw_interest_01",
+    "file": "mhw_interest_01.mp4",
+    "caption": "Psych2Go on one early sign your mental health may be struggling: your favorite activities suddenly feel meh. Talk with a friend, family member or professional. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-04T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_infj_06",
+    "file": "mbti_infj_06.mp4",
+    "caption": "Psych2Go on how people perceive the INFJ (the advocate): reserved, caring and great listeners who can seem hard to get to know, and who often withdraw when their values are not respected.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #INFJ #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-04T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mature_own_02",
+    "file": "mature_own_02.mp4",
+    "caption": "Admitting a mistake is harder than brushing it away, and it is what emotionally mature people do. Bonus: you are less likely to repeat it.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-04T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "manip_knowitall_01",
+    "file": "manip_knowitall_01.mp4",
+    "caption": "Psych2Go on how always putting yourself first can push people away. Building real confidence means you no longer need to outshine everyone.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-04T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "avoid_neglect_01",
+    "file": "avoid_neglect_01.mp4",
+    "caption": "Childhood emotional neglect can develop into an avoidant attachment style, where you feel safer keeping intense emotions to yourself. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
+    "scheduledFor": "2026-12-04T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "narc_listen_01",
+    "file": "narc_listen_01.mp4",
+    "caption": "Psych2Go lists one sign of narcissism: treating every conversation as a platform for their own ideas. Only a professional can diagnose, but you can notice the pattern.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-05T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "lee_defeat_01",
+    "file": "lee_defeat_01.mp4",
+    "caption": "A Naruto essay on Rock Lee: the loss did not make him a failure, because hard work, no matter the outcome, is a success in itself.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
+    "scheduledFor": "2026-12-05T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "rel_defensive_03",
+    "file": "rel_defensive_03.mp4",
+    "caption": "Defensiveness ignores the real problem and leaves your partner feeling unheard. Listening first helps more than winning the point.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-05T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "self_ups_01",
+    "file": "self_ups_01.mp4",
+    "caption": "Loving yourself has ups and downs: some days you feel great and some you do not, and that is more than okay. Feel and express your emotions without criticizing yourself.\n\nSource: 8 Things You Need to Know About Self-Love (Psych2Go) (CC BY) https://www.youtube.com/watch?v=BWP3NSDpF6U\n\n#SelfLove #Psychology #SelfCare #Reels",
+    "scheduledFor": "2026-12-05T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_intj_07",
+    "file": "mbti_intj_07.mp4",
+    "caption": "Psych2Go on how people perceive the INTJ (the architect): serious and reserved at first, logical and insightful, with a gift for solving problems and planning ahead.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #INTJ #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-05T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "crush_cheater_05",
+    "file": "crush_cheater_05.mp4",
+    "caption": "If several people tell you your crush has cheated before, a study cited in this video found past cheating made someone about three times more likely to cheat again. You deserve someone faithful.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-06T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mhw_overwhelm_02",
+    "file": "mhw_overwhelm_02.mp4",
+    "caption": "When a short to-do list suddenly feels huge, it can be a reaction to too much outside stress. Journaling, meditation or mindfulness can help. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-06T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mature_open_05",
+    "file": "mature_open_05.mp4",
+    "caption": "Staying open to other perspectives is a sign of emotional maturity. You do not have to agree, but listening may show you something you missed.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-06T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "manip_jealous_04",
+    "file": "manip_jealous_04.mp4",
+    "caption": "Jealousy can lead to petty reactions like flaunting photos to make others feel left out. Know your own self-worth first so you do not feel threatened.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-06T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "avoid_suppress_02",
+    "file": "avoid_suppress_02.mp4",
+    "caption": "Seeing emotions as weakness and handling everything internally is a sign of an avoidant attachment style. Being vulnerable is not a flaw. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
+    "scheduledFor": "2026-12-06T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "narc_admire_03",
+    "file": "narc_admire_03.mp4",
+    "caption": "People who look hugely confident but constantly need admiration may be insecure underneath. Only a professional can diagnose narcissism; this is about noticing patterns.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-07T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "toxic_spin_01",
+    "file": "toxic_spin_01.mp4",
+    "caption": "In a toxic relationship the other person blames you and will not be accountable. Remember, you cannot change them, but you can choose a healthy life. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Are Dealing with Narcissistic Abuse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=H_Dqczmp8Kc\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-07T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "bottle_erupt_01",
+    "file": "bottle_erupt_01.mp4",
+    "caption": "Bottling up emotions can make them more powerful, so a small issue can set them off. Naming a feeling early keeps it smaller. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 6 Signs You're Bottling Up Your Emotions (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b7l5UQSKHRU\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-07T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "lee_believe_02",
+    "file": "lee_believe_02.mp4",
+    "caption": "Rock Lee was told he could never be a ninja until one mentor believed in him. A Naruto essay on how a single believer can mold someone who thought they had no talent.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
+    "scheduledFor": "2026-12-07T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanx_judged_01",
+    "file": "sanx_judged_01.mp4",
+    "caption": "Psych2Go on one sign of social anxiety: an intense fear of being judged, constantly worrying how you look or act. Different from shyness, and help exists. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Might Have Social Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=MpovjH-06Uc\n\n#SocialAnxiety #Psychology #MentalHealth #Reels",
+    "scheduledFor": "2026-12-07T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "cant_victim_01",
+    "file": "cant_victim_01.mp4",
+    "caption": "A victim mindset means pinning the blame on everyone else, so nothing is ever their fault. Psych2Go on why trying to rescue such a person rarely works.\n\nSource: 7 Types of People You Can't Help (Psych2Go) (CC BY) https://www.youtube.com/watch?v=3vuBoe9Mp6M\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-08T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "rel_critic_04",
+    "file": "rel_critic_04.mp4",
+    "caption": "Even well-meant criticism can drive a wedge in a relationship, and you can lose track of why you love your partner because you focus on their mistakes.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-08T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "self_selfish_02",
+    "file": "self_selfish_02.mp4",
+    "caption": "Society conditions us to feel prioritizing ourselves is selfish. Stepping back from a commitment and feeling guilty is normal, but taking steps to protect your wellbeing is never selfish.\n\nSource: 8 Things You Need to Know About Self-Love (Psych2Go) (CC BY) https://www.youtube.com/watch?v=BWP3NSDpF6U\n\n#SelfLove #Psychology #SelfCare #Reels",
+    "scheduledFor": "2026-12-08T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "stress_dishes_01",
+    "file": "stress_dishes_01.mp4",
+    "caption": "Psych2Go on a study from Florida State University: mindfully washing dishes can have a positive effect on wellbeing. Focus on the smell of the soap and the feel of the water.\n\nSource: 6 Daily Habits to Reduce Stress & Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=o18I23HCQtE\n\n#Stress #Anxiety #SelfCare #Psychology #Reels",
+    "scheduledFor": "2026-12-08T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_esfp_08",
+    "file": "mbti_esfp_08.mp4",
+    "caption": "Psych2Go on how people perceive the ESFP (the performer): fun-loving, spontaneous and talkative entertainers who do not take themselves too seriously but can be hard to get to know.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ESFP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-08T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "single_incomplete_01",
+    "file": "single_incomplete_01.mp4",
+    "caption": "Psych2Go on a belief that keeps people single: the idea that you are incomplete without a relationship. The people who want one the most often find that desperation holds them back.\n\nSource: 5 Mindsets That Keep You Single (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=TVq5infc0xY\n\n#Dating #Relationships #SelfLove #Psychology #Reels #Single",
+    "scheduledFor": "2026-12-09T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "crush_user_06",
+    "file": "crush_user_06.mp4",
+    "caption": "A crush who keeps asking for favors and never returns them is using your feelings. If you keep falling for people like this, take a break and consider therapy to break the pattern.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-09T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mhw_drained_05",
+    "file": "mhw_drained_05.mp4",
+    "caption": "Long-term stress can cause mental exhaustion that sleep alone does not fix. Notice it early and give your mind real rest. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-09T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mature_pause_07",
+    "file": "mature_pause_07.mp4",
+    "caption": "We say things we do not mean when we act on impulse. A short pause lets you choose how to react.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-09T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "manip_direct_05",
+    "file": "manip_direct_05.mp4",
+    "caption": "Manipulation often comes from reluctance to simply say what you need. If this is you, a therapist can help, and you can take it step by step.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-09T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "avoid_alone_06",
+    "file": "avoid_alone_06.mp4",
+    "caption": "Independence is great, but a strong need to solve everything alone can come from having to fend for yourself early. Healthy self-sufficiency still leaves room for people.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
+    "scheduledFor": "2026-12-10T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "narc_critic_04",
+    "file": "narc_critic_04.mp4",
+    "caption": "Someone who lashes out at any criticism and believes they are infallible is showing a pattern worth noticing. Healthy people can hear feedback without exploding.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-10T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "toxic_shrink_02",
+    "file": "toxic_shrink_02.mp4",
+    "caption": "When you start acting outside your values to stop someone's anger or threats of leaving, your boundaries are being pushed. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Are Dealing with Narcissistic Abuse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=H_Dqczmp8Kc\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-10T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "bottle_distract_02",
+    "file": "bottle_distract_02.mp4",
+    "caption": "Scrolling, gaming or oversleeping to avoid a feeling is a common sign of bottling things up. Try noticing the feeling for two minutes first. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 6 Signs You're Bottling Up Your Emotions (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b7l5UQSKHRU\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-10T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "pain_vengeance_01",
+    "file": "pain_vengeance_01.mp4",
+    "caption": "A Naruto essay on Pain's philosophy: he called the cycle of hatred vengeance disguised as justice. His story teaches that pain and revenge must not fuel your motivation, because war only creates more war.\n\nSource: Naruto - Pain's Philosophy (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=jRWw6TW8a1Y\n\n#Naruto #Anime #Philosophy #Mindset #Reels",
+    "scheduledFor": "2026-12-10T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "lee_vulnerable_03",
+    "file": "lee_vulnerable_03.mp4",
+    "caption": "What makes Rock Lee inspiring is not just his energy: he admits when he feels weak or powerless and still has courage. A Naruto essay on being vulnerable and brave at once.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
+    "scheduledFor": "2026-12-11T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanx_relationships_03",
+    "file": "sanx_relationships_03.mp4",
+    "caption": "Social anxiety can make even close relationships feel stressful, not just meeting new people. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Might Have Social Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=MpovjH-06Uc\n\n#SocialAnxiety #Psychology #MentalHealth #Reels",
+    "scheduledFor": "2026-12-11T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "cant_doubter_06",
+    "file": "cant_doubter_06.mp4",
+    "caption": "Always skeptical, distrustful and pessimistic people can get in your head and fill you with doubt too. Psych2Go on protecting your own positivity.\n\nSource: 7 Types of People You Can't Help (Psych2Go) (CC BY) https://www.youtube.com/watch?v=3vuBoe9Mp6M\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-11T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "rel_compete_08",
+    "file": "rel_compete_08.mp4",
+    "caption": "Competition creates tension and resentment. Finding a solution that makes you both happy and learning to compromise builds a healthier relationship.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-11T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "self_slow_03",
+    "file": "self_slow_03.mp4",
+    "caption": "Self-love is a journey, not a switch. It took time to love the people closest to you, and it can take time to feel it for yourself. Your flaws are part of what makes you unique.\n\nSource: 8 Things You Need to Know About Self-Love (Psych2Go) (CC BY) https://www.youtube.com/watch?v=BWP3NSDpF6U\n\n#SelfLove #Psychology #SelfCare #Reels",
+    "scheduledFor": "2026-12-11T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "stress_challenge_04",
+    "file": "stress_challenge_04.mp4",
+    "caption": "When we are stressed, worrying makes us feel even more stressed. Psych2Go on seeing stress as a challenge and thinking about how your reaction will affect you in the long run.\n\nSource: 6 Daily Habits to Reduce Stress & Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=o18I23HCQtE\n\n#Stress #Anxiety #SelfCare #Psychology #Reels",
+    "scheduledFor": "2026-12-12T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_isfp_09",
+    "file": "mbti_isfp_09.mp4",
+    "caption": "Psych2Go on how people perceive the ISFP (the artist): they can seem distant at first, but they are gentle, empathetic and step in quietly to help at the right time.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ISFP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-12T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "trauma_social_01",
+    "file": "trauma_social_01.mp4",
+    "caption": "Psych2Go on one way trauma can show up: being uncomfortable around people, especially in unpredictable situations like crowds, phone calls or unexpected visitors. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Common Things People with Trauma Do (Psych2Go) (CC BY) https://www.youtube.com/watch?v=tPNDHRVXsws\n\n#Trauma #MentalHealth #Psychology #Healing #Reels",
+    "scheduledFor": "2026-12-12T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "single_rightperson_02",
+    "file": "single_rightperson_02.mp4",
+    "caption": "Psych2Go on the belief that someone will perfectly meet all your high expectations: successful relationships are more about being the right person than finding the right person.\n\nSource: 5 Mindsets That Keep You Single (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=TVq5infc0xY\n\n#Dating #Relationships #SelfLove #Psychology #Reels #Single",
+    "scheduledFor": "2026-12-12T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "crush_isolator_07",
+    "file": "crush_isolator_07.mp4",
+    "caption": "A crush who asks you to cancel plans or turns you against friends and family can lead to an abusive relationship. When you see control, it is better to move on.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-12T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mhw_scattered_07",
+    "file": "mhw_scattered_07.mp4",
+    "caption": "Feeling like too much is happening to focus on any of it is common in high-stress times. Mindfulness practices like yoga and meditation are a good place to start. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-13T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mature_today_08",
+    "file": "mature_today_08.mp4",
+    "caption": "Dwelling on the past brings regret and dwelling on the future brings stress. Learn from the past, plan for the future, and live in the present.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-13T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "manip_bait_06",
+    "file": "manip_bait_06.mp4",
+    "caption": "Saying 'if you really cared you would...' uses a relationship as bait. Work on your self-esteem and ask for what you want directly.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-13T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "avoid_trust_07",
+    "file": "avoid_trust_07.mp4",
+    "caption": "If you did not get the care you needed as a child, trusting others as an adult can be hard, and the inner critic can get louder than the positive voice. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
+    "scheduledFor": "2026-12-13T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "narc_gaslight_08",
+    "file": "narc_gaslight_08.mp4",
+    "caption": "Feeling like you cannot remember anything correctly around one person can be gaslighting. Trust your own experience and talk to someone you trust or a professional. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-13T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "toxic_worst_03",
+    "file": "toxic_worst_03.mp4",
+    "caption": "If you have integrity and get along with everyone else but one person leaves you angry and scattered, your boundaries may be getting violated. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Are Dealing with Narcissistic Abuse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=H_Dqczmp8Kc\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
+    "scheduledFor": "2026-12-14T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "bottle_mask_03",
+    "file": "bottle_mask_03.mp4",
+    "caption": "If you feel like a different person around others than you are alone, you may be holding your emotions back. Find one safe person to be real with. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 6 Signs You're Bottling Up Your Emotions (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b7l5UQSKHRU\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
+    "scheduledFor": "2026-12-14T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "pain_loss_02",
+    "file": "pain_loss_02.mp4",
+    "caption": "A Naruto essay on how the death of Nagato's best friend shaped Pain's philosophy that the world is stuck in a cycle of hatred. A look at how loss can change what we believe.\n\nSource: Naruto - Pain's Philosophy (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=jRWw6TW8a1Y\n\n#Naruto #Anime #Grief #Philosophy #Reels",
+    "scheduledFor": "2026-12-14T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "lee_hardwork_04",
+    "file": "lee_hardwork_04.mp4",
+    "caption": "Rock Lee's arc argues that hard work does not always beat talent, but it teaches resilience, patience, how to never give up and how to adapt to failure.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
+    "scheduledFor": "2026-12-14T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanx_overthink_04",
+    "file": "sanx_overthink_04.mp4",
+    "caption": "Social anxiety can make you obsess over every social interaction and read meaning into small things. Ask yourself what evidence you actually have. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Might Have Social Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=MpovjH-06Uc\n\n#SocialAnxiety #Psychology #MentalHealth #Reels",
+    "scheduledFor": "2026-12-14T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "cant_quitter_07",
+    "file": "cant_quitter_07.mp4",
+    "caption": "If someone in your life quits everything, you are better off keeping your distance than trying to change them. Giving your all for someone unwilling to try is not fair to you.\n\nSource: 7 Types of People You Can't Help (Psych2Go) (CC BY) https://www.youtube.com/watch?v=3vuBoe9Mp6M\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-15T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "rel_mindread_10",
+    "file": "rel_mindread_10.mp4",
+    "caption": "Expecting your partner to know what you want is unfair to them. It is your responsibility to say it, because otherwise they will never know something is wrong.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
+    "scheduledFor": "2026-12-15T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "self_hard_08",
+    "file": "self_hard_08.mp4",
+    "caption": "Self-love can mean doing what is best for you even when it does not excite you right now: sleeping early before a big day, staying in to finish an assignment, or saying no to make time for yourself.\n\nSource: 8 Things You Need to Know About Self-Love (Psych2Go) (CC BY) https://www.youtube.com/watch?v=BWP3NSDpF6U\n\n#SelfLove #Psychology #SelfCare #Reels",
+    "scheduledFor": "2026-12-15T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "stress_meditate_05",
+    "file": "stress_meditate_05.mp4",
+    "caption": "If you know your day will be busy and stressful, Psych2Go suggests setting aside five or ten minutes each morning for mindful meditation.\n\nSource: 6 Daily Habits to Reduce Stress & Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=o18I23HCQtE\n\n#Stress #Anxiety #SelfCare #Psychology #Reels",
+    "scheduledFor": "2026-12-15T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "mbti_istp_10",
+    "file": "mbti_istp_10.mp4",
+    "caption": "Psych2Go on how people perceive the ISTP (the crafter): logical, adaptable and efficient, with hands-on hobbies and a strong need for privacy.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ISTP #Personality #Psychology #Reels",
+    "scheduledFor": "2026-12-15T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "trauma_shutdown_02",
+    "file": "trauma_shutdown_02.mp4",
+    "caption": "Psych2Go on how people with trauma may shut down or isolate when something unexpected happens: going quiet, withdrawing or excusing themselves. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Common Things People with Trauma Do (Psych2Go) (CC BY) https://www.youtube.com/watch?v=tPNDHRVXsws\n\n#Trauma #MentalHealth #Psychology #Healing #Reels",
+    "scheduledFor": "2026-12-16T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "single_mindset_03",
+    "file": "single_mindset_03.mp4",
+    "caption": "Psych2Go on how our beliefs about relationships shape our reality. Whatever has held you back, you can reclaim your power by adopting a more positive mindset.\n\nSource: 5 Mindsets That Keep You Single (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=TVq5infc0xY\n\n#Dating #Relationships #SelfLove #Psychology #Reels #Mindset",
+    "scheduledFor": "2026-12-16T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanxb_drain_01",
+    "file": "sanxb_drain_01.mp4",
+    "caption": "Many people with social anxiety feel exhausted after a social event, because worrying and holding the anxiety back is tiring. Take care of yourself and your needs first. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Things Only People With Social Anxiety Will Understand (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b4kfRxvj1Jc\n\n#SocialAnxiety #Psychology #MentalHealth #Introvert #Reels",
+    "scheduledFor": "2026-12-16T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "adhd_bored_02",
+    "file": "adhd_bored_02.mp4",
+    "caption": "Psych2Go on inattentive ADHD: boredom alone is not a sign of a disorder, and often your brain just needs more stimulation. But when you are overwhelmed it can shut down or get bored as a response. A signs list is not a diagnosis: if this sounds like you, talk to a professional.\n\nSource: 5 Signs of Inattentive ADHD (ADD) (Psych2Go) (CC BY) https://www.youtube.com/watch?v=O0-9Zh6PZaM\n\n#ADHD #Psychology #MentalHealth #Focus #Reels",
+    "scheduledFor": "2026-12-16T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanxb_quality_04",
+    "file": "sanxb_quality_04.mp4",
+    "caption": "Not everyone's idea of fun is a party with a huge group. Psych2Go says there is a friend out there for everyone, even if you are socially anxious. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Things Only People With Social Anxiety Will Understand (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b4kfRxvj1Jc\n\n#SocialAnxiety #Psychology #MentalHealth #Introvert #Reels",
+    "scheduledFor": "2026-12-16T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "adhd_details_03",
+    "file": "adhd_details_03.mp4",
+    "caption": "Psych2Go on one sign of inattentive ADHD: overlooking details and making careless mistakes. Spending a little longer on the task can help. A signs list is not a diagnosis: if this sounds like you, talk to a professional.\n\nSource: 5 Signs of Inattentive ADHD (ADD) (Psych2Go) (CC BY) https://www.youtube.com/watch?v=O0-9Zh6PZaM\n\n#ADHD #Psychology #MentalHealth #Focus #Reels",
+    "scheduledFor": "2026-12-17T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanxb_judging_06",
+    "file": "sanxb_judging_06.mp4",
+    "caption": "Social anxiety can feel like being under a magnifying glass, but people are rarely as focused on you as you think, and they likely have their own worries too. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Things Only People With Social Anxiety Will Understand (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b4kfRxvj1Jc\n\n#SocialAnxiety #Psychology #MentalHealth #Introvert #Reels",
+    "scheduledFor": "2026-12-17T13:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "witch_page_01",
+    "file": "witch_page_01.mp4",
+    "caption": "A manga essay on Witch Hat Atelier: a love letter to illustration where every page turn reveals a new experiment, so even a perfect anime would leave half the magic in the space between the panels.\n\nSource: The Most Beautiful Manga I've Ever Read (Basement Life) (CC BY) https://www.youtube.com/watch?v=XYK3EBxrSgQ\n\n#Manga #WitchHatAtelier #Anime #Art #Reels",
+    "scheduledFor": "2026-12-17T16:30:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "adhd_chores_04",
+    "file": "adhd_chores_04.mp4",
+    "caption": "Psych2Go on how a mind running a thousand miles a minute can forget routine chores, and how a plan that makes tasks easier to remember can help. A signs list is not a diagnosis: if this sounds like you, talk to a professional.\n\nSource: 5 Signs of Inattentive ADHD (ADD) (Psych2Go) (CC BY) https://www.youtube.com/watch?v=O0-9Zh6PZaM\n\n#ADHD #Psychology #MentalHealth #Focus #Reels",
+    "scheduledFor": "2026-12-17T20:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "sanxb_harshest_07",
+    "file": "sanxb_harshest_07.mp4",
+    "caption": "Comparing yourself to others and self-criticism can seriously hurt your mental and emotional health. Psych2Go on being kinder to yourself, even if that means leaving early or an evening at home. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 7 Things Only People With Social Anxiety Will Understand (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b4kfRxvj1Jc\n\n#SocialAnxiety #Psychology #MentalHealth #Introvert #Reels",
+    "scheduledFor": "2026-12-17T22:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "manhwa_hurt_01",
+    "file": "manhwa_hurt_01.mp4",
+    "caption": "A manhwa essay on a main character who acts coldly and manipulatively: underneath is a hurt girl who just wants to be loved, doing to others what was done to her. Understanding is not the same as excusing.\n\nSource: When the Main Character is a Narcissist (Serracha) (CC BY) https://www.youtube.com/watch?v=VFHB6AfJpDw\n\n#Manhwa #Webtoon #Psychology #Characters #Reels",
+    "scheduledFor": "2026-12-18T09:00:00+05:30",
+    "targets": [
+      "instagram_reel",
+      "facebook_reel"
+    ],
+    "posted": false,
+    "results": {},
+    "errors": {}
+  },
+  {
+    "id": "witch_new_02",
+    "file": "witch_new_02.mp4",
+    "caption": "A manga essay on Witch Hat Atelier: a story built on the idea that drawing is a kind of magic, full of moments that capture the warm feeling you get when you see something truly new and fun.\n\nSource: The Most Beautiful Manga I've Ever Read (Basement Life) (CC BY) https://www.youtube.com/watch?v=XYK3EBxrSgQ\n\n#Manga #WitchHatAtelier #Anime #Art #Reels",
+    "scheduledFor": "2026-12-18T13:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
