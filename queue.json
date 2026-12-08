@@ -3389,434 +3389,335 @@
     "id": "crush_bully_04",
     "file": "crush_bully_04.mp4",
     "caption": "A crush who is rude to staff, strangers or your friends is a major red flag: even if they are nice to you, there is no guarantee they will not treat you the same way.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
-    "scheduledFor": "2026-12-03T20:00:00+05:30",
+    "scheduledFor": "2026-12-18T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
+    "results": {
+      "facebook_reel": "2046203322719691"
     },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {},
+    "facebookScheduled": true
   },
   {
     "id": "mbti_entj_05",
     "file": "mbti_entj_05.mp4",
     "caption": "Psych2Go on how people perceive the ENTJ (the commander): visionaries who take charge, but who can also come across as controlling when they make demands without giving others time to process.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #ENTJ #Personality #Psychology #Reels",
-    "scheduledFor": "2026-12-03T22:00:00+05:30",
+    "scheduledFor": "2026-12-18T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
+    "results": {
+      "facebook_reel": "1523230906589880"
     },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {},
+    "facebookScheduled": true
   },
   {
     "id": "mhw_interest_01",
     "file": "mhw_interest_01.mp4",
     "caption": "Psych2Go on one early sign your mental health may be struggling: your favorite activities suddenly feel meh. Talk with a friend, family member or professional. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-04T09:00:00+05:30",
+    "scheduledFor": "2026-12-19T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
+    "results": {
+      "facebook_reel": "1148508821433019"
     },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {},
+    "facebookScheduled": true
   },
   {
     "id": "mbti_infj_06",
     "file": "mbti_infj_06.mp4",
     "caption": "Psych2Go on how people perceive the INFJ (the advocate): reserved, caring and great listeners who can seem hard to get to know, and who often withdraw when their values are not respected.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #INFJ #Personality #Psychology #Reels",
-    "scheduledFor": "2026-12-04T13:00:00+05:30",
+    "scheduledFor": "2026-12-19T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
+    "results": {
+      "facebook_reel": "1642815700496787"
     },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {},
+    "facebookScheduled": true
   },
   {
     "id": "mature_own_02",
     "file": "mature_own_02.mp4",
     "caption": "Admitting a mistake is harder than brushing it away, and it is what emotionally mature people do. Bonus: you are less likely to repeat it.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-04T16:30:00+05:30",
+    "scheduledFor": "2026-12-20T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "manip_knowitall_01",
     "file": "manip_knowitall_01.mp4",
     "caption": "Psych2Go on how always putting yourself first can push people away. Building real confidence means you no longer need to outshine everyone.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-04T20:00:00+05:30",
+    "scheduledFor": "2026-12-20T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "avoid_neglect_01",
     "file": "avoid_neglect_01.mp4",
     "caption": "Childhood emotional neglect can develop into an avoidant attachment style, where you feel safer keeping intense emotions to yourself. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
-    "scheduledFor": "2026-12-04T22:00:00+05:30",
+    "scheduledFor": "2026-12-21T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "narc_listen_01",
     "file": "narc_listen_01.mp4",
     "caption": "Psych2Go lists one sign of narcissism: treating every conversation as a platform for their own ideas. Only a professional can diagnose, but you can notice the pattern.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
-    "scheduledFor": "2026-12-05T09:00:00+05:30",
+    "scheduledFor": "2026-12-21T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "lee_defeat_01",
     "file": "lee_defeat_01.mp4",
     "caption": "A Naruto essay on Rock Lee: the loss did not make him a failure, because hard work, no matter the outcome, is a success in itself.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
-    "scheduledFor": "2026-12-05T13:00:00+05:30",
+    "scheduledFor": "2026-12-22T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "rel_defensive_03",
     "file": "rel_defensive_03.mp4",
     "caption": "Defensiveness ignores the real problem and leaves your partner feeling unheard. Listening first helps more than winning the point.\n\nSource: 10 Behaviors that Destroy Relationships (Psych2Go) (CC BY) https://www.youtube.com/watch?v=zWb6sO2vodY\n\n#Relationships #Psychology #Communication #Reels",
-    "scheduledFor": "2026-12-05T16:30:00+05:30",
+    "scheduledFor": "2026-12-22T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "self_ups_01",
     "file": "self_ups_01.mp4",
     "caption": "Loving yourself has ups and downs: some days you feel great and some you do not, and that is more than okay. Feel and express your emotions without criticizing yourself.\n\nSource: 8 Things You Need to Know About Self-Love (Psych2Go) (CC BY) https://www.youtube.com/watch?v=BWP3NSDpF6U\n\n#SelfLove #Psychology #SelfCare #Reels",
-    "scheduledFor": "2026-12-05T20:00:00+05:30",
+    "scheduledFor": "2026-12-23T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "mbti_intj_07",
     "file": "mbti_intj_07.mp4",
     "caption": "Psych2Go on how people perceive the INTJ (the architect): serious and reserved at first, logical and insightful, with a gift for solving problems and planning ahead.\n\nSource: What People Think Of You, Based on Your MBTI Personality Type (Psych2Go, animated by Evelvaii) (CC BY) https://www.youtube.com/watch?v=Gv3dwavgZ9Y\n\n#MBTI #INTJ #Personality #Psychology #Reels",
-    "scheduledFor": "2026-12-05T22:00:00+05:30",
+    "scheduledFor": "2026-12-23T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "crush_cheater_05",
     "file": "crush_cheater_05.mp4",
     "caption": "If several people tell you your crush has cheated before, a study cited in this video found past cheating made someone about three times more likely to cheat again. You deserve someone faithful.\n\nSource: 7 Types of Toxic Crushes You Should Avoid (Psych2Go) (CC BY) https://www.youtube.com/watch?v=6mqzcnmgTPU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
-    "scheduledFor": "2026-12-06T09:00:00+05:30",
+    "scheduledFor": "2026-12-24T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "mhw_overwhelm_02",
     "file": "mhw_overwhelm_02.mp4",
     "caption": "When a short to-do list suddenly feels huge, it can be a reaction to too much outside stress. Journaling, meditation or mindfulness can help. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 10 Signs Your Mental Health is Getting Worse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=5bNI_NloNa8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-06T13:00:00+05:30",
+    "scheduledFor": "2026-12-24T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "mature_open_05",
     "file": "mature_open_05.mp4",
     "caption": "Staying open to other perspectives is a sign of emotional maturity. You do not have to agree, but listening may show you something you missed.\n\nSource: 8 Ways to Become More Emotionally Mature (Psych2Go) (CC BY) https://www.youtube.com/watch?v=hxCvJJv2vw8\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-06T16:30:00+05:30",
+    "scheduledFor": "2026-12-25T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "manip_jealous_04",
     "file": "manip_jealous_04.mp4",
     "caption": "Jealousy can lead to petty reactions like flaunting photos to make others feel left out. Know your own self-worth first so you do not feel threatened.\n\nSource: 6 Signs You're Manipulative Without Realizing It (Psych2Go) (CC BY) https://www.youtube.com/watch?v=vuG2g8qV1FY\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-06T20:00:00+05:30",
+    "scheduledFor": "2026-12-25T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "avoid_suppress_02",
     "file": "avoid_suppress_02.mp4",
     "caption": "Seeing emotions as weakness and handling everything internally is a sign of an avoidant attachment style. Being vulnerable is not a flaw. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs of an Avoidant Attachment Style (Psych2Go) (CC BY) https://www.youtube.com/watch?v=nqlce10FyVU\n\n#Psychology #MentalHealth #SelfAwareness #Reels #Attachment",
-    "scheduledFor": "2026-12-06T22:00:00+05:30",
+    "scheduledFor": "2026-12-26T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "narc_admire_03",
     "file": "narc_admire_03.mp4",
     "caption": "People who look hugely confident but constantly need admiration may be insecure underneath. Only a professional can diagnose narcissism; this is about noticing patterns.\n\nSource: 9 Signs Someone is a Narcissist (Psych2Go) (CC BY) https://www.youtube.com/watch?v=bVK6lhpL8iU\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
-    "scheduledFor": "2026-12-07T09:00:00+05:30",
+    "scheduledFor": "2026-12-26T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "toxic_spin_01",
     "file": "toxic_spin_01.mp4",
     "caption": "In a toxic relationship the other person blames you and will not be accountable. Remember, you cannot change them, but you can choose a healthy life. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Are Dealing with Narcissistic Abuse (Psych2Go) (CC BY) https://www.youtube.com/watch?v=H_Dqczmp8Kc\n\n#Psychology #Relationships #RedFlags #Dating #Reels",
-    "scheduledFor": "2026-12-07T13:00:00+05:30",
+    "scheduledFor": "2026-12-27T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "bottle_erupt_01",
     "file": "bottle_erupt_01.mp4",
     "caption": "Bottling up emotions can make them more powerful, so a small issue can set them off. Naming a feeling early keeps it smaller. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 6 Signs You're Bottling Up Your Emotions (Psych2Go) (CC BY) https://www.youtube.com/watch?v=b7l5UQSKHRU\n\n#Psychology #MentalHealth #SelfAwareness #Reels",
-    "scheduledFor": "2026-12-07T16:30:00+05:30",
+    "scheduledFor": "2026-12-27T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "lee_believe_02",
     "file": "lee_believe_02.mp4",
     "caption": "Rock Lee was told he could never be a ninja until one mentor believed in him. A Naruto essay on how a single believer can mold someone who thought they had no talent.\n\nSource: The Philosophy of Rock Lee - For The Boy Without Talent (Naruto) (Sage's Rain) (CC BY) https://www.youtube.com/watch?v=DWZHqMpg_Lc\n\n#Naruto #RockLee #Anime #Motivation #Reels",
-    "scheduledFor": "2026-12-07T20:00:00+05:30",
+    "scheduledFor": "2026-12-28T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 3
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "sanx_judged_01",
     "file": "sanx_judged_01.mp4",
     "caption": "Psych2Go on one sign of social anxiety: an intense fear of being judged, constantly worrying how you look or act. Different from shyness, and help exists. If this feels familiar, you are not alone: talk to someone you trust or a local helpline.\n\nSource: 8 Signs You Might Have Social Anxiety (Psych2Go) (CC BY) https://www.youtube.com/watch?v=MpovjH-06Uc\n\n#SocialAnxiety #Psychology #MentalHealth #Reels",
-    "scheduledFor": "2026-12-07T22:00:00+05:30",
+    "scheduledFor": "2026-12-28T22:00:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token",
-      "instagram_reel": "Malformed access token"
-    },
-    "attempts": {
-      "instagram_reel": 2
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "cant_victim_01",
     "file": "cant_victim_01.mp4",
     "caption": "A victim mindset means pinning the blame on everyone else, so nothing is ever their fault. Psych2Go on why trying to rescue such a person rarely works.\n\nSource: 7 Types of People You Can't Help (Psych2Go) (CC BY) https://www.youtube.com/watch?v=3vuBoe9Mp6M\n\n#Relationships #Psychology #Communication #Reels",
-    "scheduledFor": "2026-12-08T09:00:00+05:30",
+    "scheduledFor": "2026-12-29T16:30:00+05:30",
     "targets": [
       "instagram_reel",
       "facebook_reel"
     ],
     "posted": false,
     "results": {},
-    "errors": {
-      "facebook_reel": "Malformed access token"
-    }
+    "errors": {},
+    "attempts": {}
   },
   {
     "id": "rel_critic_04",
@@ -3828,8 +3729,15 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "instagram_reel": "17945759754388584"
+    },
+    "errors": {
+      "facebook_reel": "Malformed access token"
+    },
+    "attempts": {
+      "instagram_reel": 1
+    }
   },
   {
     "id": "self_selfish_02",
@@ -3841,8 +3749,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "1631399754914095"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "stress_dishes_01",
@@ -3854,8 +3765,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "1865624637917910"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "mbti_esfp_08",
@@ -3867,8 +3781,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "1933069801460250"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "single_incomplete_01",
@@ -3880,8 +3797,11 @@
       "facebook_reel"
     ],
     "posted": false,
-    "results": {},
-    "errors": {}
+    "results": {
+      "facebook_reel": "1469022242105392"
+    },
+    "errors": {},
+    "facebookScheduled": true
   },
   {
     "id": "crush_user_06",
